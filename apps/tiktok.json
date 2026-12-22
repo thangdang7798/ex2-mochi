@@ -1,0 +1,12 @@
+{
+  "versionCode": 460901,
+  "versionName": "46.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/tiktok.apk.001",
+  "apkParts": [
+    "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/tiktok.apk.001",
+    "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/tiktok.apk.002"
+  ],
+  "sizeBytes": 87767864,
+  "sha256": "4ef5cad9662ba7d26067d29b3f118ee4518415ebe0267b3d82a34e7b2dcc205e",
+  "notes": ""
+}
