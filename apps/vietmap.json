@@ -1,15 +1,14 @@
 {
-  "versionCode": 178555549,
-  "versionName": "3.3.4",
+  "versionCode": 179748273,
+  "versionName": "3.5.0",
   "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/vietmap.xapk.001",
   "apkParts": [
     "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/vietmap.xapk.001",
     "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/vietmap.xapk.002",
     "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/vietmap.xapk.003",
-    "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/vietmap.xapk.004",
-    "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/vietmap.xapk.005"
+    "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/vietmap.xapk.004"
   ],
-  "sizeBytes": 241345715,
-  "sha256": "b5d98652fa67fddd4ce647e7f3c9e28e799896ff9cfe33e34ac6353cd8c09a15",
+  "sizeBytes": 200867174,
+  "sha256": "cc252ca58319e3e55da99c6e67dda54636ac837177c7394084a690b0bcedf1fd",
   "notes": ""
 }
