@@ -1,0 +1,12 @@
+{
+  "versionCode": 149705504,
+  "versionName": "9.2.10.3040",
+  "apkUrl": "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/spotify.xapk.001",
+  "apkParts": [
+    "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/spotify.xapk.001",
+    "https://raw.githubusercontent.com/thangdang7798/ex2-mochi/main/apps/spotify.xapk.002"
+  ],
+  "sizeBytes": 76702679,
+  "sha256": "6894272992a1de1f73d9aa74b5fe5de5c1f77721a6612f5c618a4c288520e4eb",
+  "notes": ""
+}
